@@ -34,6 +34,8 @@ const DEFAULT_SCOPES = [
   'instagram_basic',
   'pages_show_list',
   'pages_read_engagement',
+  'read_insights',
+  'pages_read_user_content',
   'instagram_manage_insights',
   'business_management',
   'pages_manage_posts',
