@@ -146,7 +146,7 @@ export class PostAnalyticsService {
     private readonly config: ConfigService,
     private readonly meta: MetaService,
   ) {}
-  @Cron(CronExpression.EVERY_10_SECONDS)
+  @Cron(CronExpression.EVERY_DAY_AT_3AM)
   async postAnalyticsJob() {
     const capturedAt = new Date();
     capturedAt.setHours(0, 0, 0, 0);

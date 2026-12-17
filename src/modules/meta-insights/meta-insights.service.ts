@@ -37,7 +37,7 @@ export class MetaInsightsService {
     @Inject(forwardRef(() => MetaService))
     private readonly metaService: MetaService,
   ) {}
-  @Cron(CronExpression.EVERY_10_SECONDS)
+  @Cron(CronExpression.EVERY_DAY_AT_2AM)
   async metaInsightsJob() {
     const pages = await this.prisma.facebookPage.findMany();
     for (const page of pages) {
