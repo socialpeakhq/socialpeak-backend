@@ -91,6 +91,9 @@ model Post {
   platforms        String[]     @default([])
   status           String       @default("fired")
   metadata         Json?
+
+  @@index([workspace_id, status, scheduled_at])
+  @@index([status, scheduled_at])
 }
 
 model PostTarget {
